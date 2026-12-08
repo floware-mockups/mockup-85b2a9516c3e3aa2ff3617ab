@@ -1,0 +1,249 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale per consultare le disponibilità e registrare le prenotazioni delle sale dell’ufficio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale nei prossimi giorni.",
+      "metrics": [
+        {
+          "label": "Prenotazioni in programma",
+          "value": "8"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Occupazione media",
+          "value": "62%"
+        },
+        {
+          "label": "Richieste da confermare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00–10:00",
+          "Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "10:30–11:30",
+          "Vela",
+          "Gruppo Quarzo",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "14:00–15:00",
+          "Nubi",
+          "Ufficio Lumo",
+          "Da confermare"
+        ],
+        [
+          "13/05/2025",
+          "09:30–10:30",
+          "Quarzo",
+          "Gruppo Vela",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "11:00–12:00",
+          "Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "10:00–11:00",
+          "Vela",
+          "Gruppo Quarzo",
+          "Da confermare"
+        ],
+        [
+          "15/05/2025",
+          "09:00–10:30",
+          "Nubi",
+          "Ufficio Vela",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "13:30–14:30",
+          "Quarzo",
+          "Gruppo Lumo",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale",
+      "title": "Sale disponibili",
+      "description": "Elenco degli spazi prenotabili con capienza e dotazioni essenziali.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "46"
+        },
+        {
+          "label": "Sale con videoconferenza",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Vela",
+          "8",
+          "Videoconferenza, schermo",
+          "Disponibile"
+        ],
+        [
+          "Nubi",
+          "16",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Quarzo",
+          "10",
+          "Videoconferenza, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Manutenzione programmata"
+        ],
+        [
+          "Vela",
+          "8",
+          "Videoconferenza, schermo",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti in attesa di verifica o già definite.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        },
+        {
+          "label": "Rifiutate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ufficio Lumo",
+          "Nubi",
+          "12/05/2025",
+          "14:00–15:00",
+          "Da confermare"
+        ],
+        [
+          "Gruppo Vela",
+          "Vela",
+          "14/05/2025",
+          "10:00–11:00",
+          "Da confermare"
+        ],
+        [
+          "Ufficio Nubi",
+          "Lumo",
+          "13/05/2025",
+          "11:00–12:00",
+          "Confermata"
+        ],
+        [
+          "Gruppo Quarzo",
+          "Lumo",
+          "12/05/2025",
+          "09:00–10:00",
+          "Confermata"
+        ],
+        [
+          "Ufficio Vela",
+          "Nubi",
+          "15/05/2025",
+          "09:00–10:30",
+          "Confermata"
+        ],
+        [
+          "Gruppo Lumo",
+          "Quarzo",
+          "16/05/2025",
+          "13:30–14:30",
+          "Rifiutata"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
